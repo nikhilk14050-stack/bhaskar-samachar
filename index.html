@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>भास्कर समाचार</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+background:#f4f4f4;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+.topbar{
+background:#c40000;
+color:white;
+padding:8px;
+font-size:14px;
+}
+
+.navbar{
+background:#fff;
+box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+.logo{
+font-size:35px;
+font-weight:bold;
+color:#d10000;
+}
+
+.hero{
+height:500px;
+background:url('https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+position:relative;
+}
+
+.overlay{
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.55);
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+color:white;
+text-align:center;
+}
+
+.overlay h1{
+font-size:60px;
+font-weight:bold;
+}
+
+.news-card{
+background:white;
+padding:15px;
+margin-top:25px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.news-card:hover{
+transform:translateY(-5px);
+}
+
+.news-card img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:8px;
+}
+
+.footer{
+background:#111;
+color:white;
+padding:30px;
+margin-top:50px;
+text-align:center;
+}
+
+.breaking{
+background:red;
+color:white;
+padding:10px;
+font-weight:bold;
+}
+
+marquee{
+font-size:18px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="topbar text-center">
+
+📅 <span id="date"></span>
+
+</div>
+
+<nav class="navbar navbar-expand-lg">
+
+<div class="container">
+
+<a class="navbar-brand logo" href="#">भास्कर समाचार</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item"><a class="nav-link" href="#">होम</a></li>
+
+<li class="nav-item"><a class="nav-link" href="#">देश</a></li>
+
+<li class="nav-item"><a class="nav-link" href="#">राजनीति</a></li>
+
+<li class="nav-item"><a class="nav-link" href="#">खेल</a></li>
+
+<li class="nav-item"><a class="nav-link" href="#">मनोरंजन</a></li>
+
+<li class="nav-item"><a class="nav-link" href="#">बिजनेस</a></li>
+
+<li class="nav-item"><a class="nav-link" href="#">टेक्नोलॉजी</a></li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<div class="breaking">
+
+<marquee>
+
+🔥 Breaking News : भास्कर समाचार में आपका स्वागत है | देश-दुनिया की हर बड़ी खबर सबसे पहले |
+
+</marquee>
+
+</div>
+
+<section class="hero">
+
+<div class="overlay">
+
+<h1>भास्कर समाचार</h1>
+
+<p>सच के साथ... सबसे तेज़</p>
+
+</div>
+
+</section>
+
+<div class="container">
+
+<div class="row">
+
+<div class="col-md-4">
+
+<div class="news-card">
+
+<img src="https://picsum.photos/500/300?1">
+
+<h4 class="mt-3">आज की बड़ी खबर</h4>
+
+<p>
+
+यहाँ आपकी मुख्य खबर दिखाई जाएगी।
+
+</p>
+
+<button class="btn btn-danger">
+
+पूरा पढ़ें
+
+</button>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="news-card">
+
+<img src="https://picsum.photos/500/300?2">
+
+<h4 class="mt-3">राजनीति</h4>
+
+<p>
+
+राजनीति की ताज़ा खबरें यहाँ दिखाई जाएँगी।
+
+</p>
+
+<button class="btn btn-danger">
+
+पूरा पढ़ें
+
+</button>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="news-card">
+
+<img src="https://picsum.photos/500/300?3">
+
+<h4 class="mt-3">खेल</h4>
+
+<p>
+
+क्रिकेट, फुटबॉल और अन्य खेलों की खबरें।
+
+</p>
+
+<button class="btn btn-danger">
+
+पूरा पढ़ें
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="footer">
+
+<h3>भास्कर समाचार</h3>
+
+<p>
+
+© 2026 Bhaskar Samachar
+
+</p>
+
+</div>
+
+<script>
+
+document.getElementById("date").innerHTML=new Date().toLocaleString();
+
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
